@@ -1,0 +1,151 @@
+\section{Exact integral divisibility}\label{sec:div}
+
+\subsection{Odd primes and the choice of sign}
+At an odd prime \(\ell\), take the unramified quadratic extension
+of \(\Q_\ell\) and then adjoin \(\pi=\sqrt{\ell}\). Normalize the
+valuation by \(w(\pi)=1\). Compare two points over this one field.
+At the reference point choose the reduction of \(s\) to be a nonzero
+square distinct from \(1,-1\), possible since \(\ell^2\ge9\).
+For the three rows below the reductions of \(R^2\) there are
+\(1/\bar s,-1/\bar s,1/\bar s^2\), respectively. Each is a nonzero
+square, so the reference point lifts and all three tame symbols are 1.
+Here are the second points and the conditions imposed by
+Proposition~\ref{prop:tests}(1) on a putative integral representative
+of the class of \(H\).
+\begin{equation}\label{eq:odd}
+\begin{array}{@{}cccccc@{}}
+\toprule
+ \text{prime} &s&\partial H&\partial\theta_s&\partial\theta_U
+   &\text{condition over }\F_2\\
+\midrule
+ \ell\mid a-4&-1+\pi&-1&1&-1&\delta=1\\
+ \ell\mid a+4& 1+\pi& 1&1&-1&\delta=0\\
+ \ell\mid a  & \pi&-1&-1&-1&\epsilon+\delta=1\\
+\bottomrule
+\end{array}
+\end{equation}
+In the first two rows \(r=b=1,\ e=0\), and
+\(\overline{R^2}=-1\). In the third \(e=r=1,\ b=0\), and
+\(\overline{s^2R^2}=1\). These simple roots lift, and \eqref{eq:H}
+gives the entries. The ramification ensures that a positive
+valuation of \(a-4\) or \(a+4\), of whatever multiplicity over
+\(\Q_\ell\), is at least two in the test field.
+
+For the actual symbol \(H+\theta_U\), the second row gives a
+nontrivial evaluation whenever an odd prime divides \(a+4\).
+Similarly the first row excludes \(H+\theta_s\) if an odd prime
+divides \(a-4\). A symbol coming from the model has trivial evaluated
+tame symbol on a common open, as in Proposition~\ref{prop:tests}.
+Together with \eqref{eq:signs} and the integral constructions in
+Section~\ref{sec:maps} this proves both assertions about the signed
+symbols. For an arbitrary half modulo torsion the first two rows
+are incompatible if both kinds of prime exist. This proves the
+criterion for \(j(a)\ge1\).
+
+\begin{cor}\label{cor:all}
+For \(u\in\Q\setminus\{0,1,-1\}\) the symbol \(\alpha_u\) of
+\eqref{eq:alpha} is integral if and only if \(4u\in\Z\) and
+\(|4u+4|\in\{1,2,4,8,\ldots\}\).
+\end{cor}
+\begin{proof}
+Take \(a=|4u|\). Equation~\eqref{eq:signs} gives
+\(2\alpha_{-|u|}=-2\alpha_{|u|}\) on the same curve.
+If \(a\) is nonintegral, both doubles have non-torsion residue
+by Lemma~\ref{lem:vertical}. For positive integral \(a\ne4\),
+the proof of \eqref{eq:H} and the two signed constructions in
+Section~\ref{sec:maps} apply unchanged. The second and first
+rows of \eqref{eq:odd} exclude odd divisors of \(a+4\) and
+\(a-4\) for integrality of \(\alpha_{|u|}\) and
+\(\alpha_{-|u|}\), respectively. This only uses evaluation of
+actual integral classes and needs no description of the torsion edge.
+\end{proof}
+
+\subsection{Excluding quarters away from the two exceptions}
+If \(A\) has an integral quarter modulo torsion, there is a
+\(\gamma=2\zeta,\ \zeta\in\II(F_a)\), with the same class as \(H\).
+Both tests of Proposition~\ref{prop:tests} must then hold for the
+same \((\epsilon,\delta)\).
+
+First suppose \(a-4=2^m,\ a\ne8,12\). Both \(a+4\) and \(a\) have
+odd prime factors, by factoring \(2^m+8\) and \(2^m+4\).
+The forced class for the tests is \(H+\theta_s\).
+At \(s>0\) its real Hilbert sign is positive. For \(-1<s<-4/a\)
+we have \(U>0,\ W<0,\ 0<R^2<1\), whence \(p>0,\ 1+s>0\).
+Here the sign of \(H\) is positive and that of \(\theta_s\)
+is negative. This contradicts constancy.
+
+Next suppose \(a+4=2^m\) with \(m\) odd, necessarily \(m\ge5\).
+Now \(a-4\) and \(a\) have odd prime factors. The forced correction
+gives \(H+\theta_U=\alpha_u\). Lemma~\ref{lem:comp} gives a nonzero
+reduction in the projective curve's cohomology, a contradiction.
+
+It remains to consider \(a+4=h^2\) with \(h=2^n,\ n\ge3\), before
+treating \(8,12\). Any quarter has the class of \(J\) of
+Lemma~\ref{lem:J}. Choose odd primes \(\ell_-\mid h-2\) and
+\(\ell_+\mid h+2\), which exist and are distinct. Both divide \(a\).
+Use the third row of \eqref{eq:odd}. At the reference point
+\(\partial J=1\), whereas at \(s=\pi\) it is \(h/2\) modulo the
+prime by \eqref{eq:J}. These signs are \(1,-1\), respectively.
+The corrections \(\theta_s,\theta_U\) both have sign \(-1\) at
+both test points \(s=\pi\). Applied to \(J\), the first test of
+Proposition~\ref{prop:tests} forces \(\epsilon+\delta\) to be both
+zero and one. Thus no integral representative of this quarter exists.
+
+\subsection{Two dyadic certificates}
+For odd units \(v,w\in\Z_2^\times\) the quadratic Hilbert symbol
+\([2^iv,2^jw]_2\) is \((-1)\) to the power
+\[
+ \frac{v-1}{2}\frac{w-1}{2}
+    +i\frac{w^2-1}{8}+j\frac{v^2-1}{8}
+ \pmod 2
+\]
+by the usual explicit formula \cite[Chapter~III]{Serre}.
+For \(a=12\) choose \(h=-4\). In \eqref{eq:J} at an odd prime a
+nontrivial value requires that prime to divide \(a\). Indeed for
+\(e>0\) and \(a\) a unit we have \(r=0\), and for \(e<0\) we have
+\(b=e\). At 3, \(h/2\equiv1\). In residue characteristic two use
+\(2J=\alpha_u\) and integrality of \(\alpha_u\).
+Thus \(J\) is an integral quarter.
+
+Set \(t=2/(h(1+R))\). Since
+\(J=\sym{t}{s}-\sym{L}{R}-\sym{h}{-1}\)
+and \([h,-1]_2=-1\), the evaluations are
+\begin{center}\small
+\begin{tabular}{@{}ccccccccc@{}}
+\toprule
+ \(s\)&\(R^2\)&\(R\bmod8\)&\(v_2(L)\)&\([t,s]_2\)&\([L,R]_2\)&
+ \(J\)&\(\theta_s\)&\(\theta_U\)\\
+\midrule
+ \(7\)&\(11/35\)&5&4& \(+\)&\(+\)&\(-\)&\(-\)&\(+\)\\
+ \(15\)&\(23/135\)&1&5& \(-\)&\(+\)&\(+\)&\(-\)&\(+\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Both squares are \(1\bmod8\). Choose the root \(1\bmod4\) and
+square modulo 16 to determine its class modulo 8. The order of
+\(t\) is \(-2\), and its odd parts are \(1,3\bmod4\), respectively.
+No correction makes the two signs of \(J\) equal. Hence the class of
+\(J\) is not even a horizontal double modulo torsion.
+
+At \(a=8\) use \(F_8\simeq F_2\) via \((D,V)\mapsto(D/4,V/8)\).
+The class \(C\) is the pullback of \(A\) for parameter 2.
+On \(F_2\) the symbol \(\eta=H+\theta_s\) is integral
+since \(|2-4|=2\), and \(2\eta\) pulls back to \(C\).
+Lemma~\ref{lem:lines} gives \(A=8\eta\) modulo torsion after
+transport. At parameter 2, \eqref{eq:J0} gives
+\(\eta=2J_0-\sym{6}{-s}+\theta_s+\theta_U\).
+The corresponding table is
+\begin{center}\small
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+ \(s\)&\(R^2\)&\([6,-s]_2\)&\(\theta_s\)&\(\theta_U\)\\
+\midrule
+ \(3\)&\(5/21\)&\(-\)&\(-\)&\(-\)\\
+ \(7\)&\(3/35\)&\(+\)&\(-\)&\(-\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Again both squares are \(1\bmod8\) and neither correction can
+remove the variation. This rules out a further division and
+completes the proof of Theorem~\ref{thm:val}. In particular \(A\)
+has infinite order in every case.

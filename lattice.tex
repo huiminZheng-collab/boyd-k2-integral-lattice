@@ -1,0 +1,103 @@
+\section{The lattice and its presentations}\label{sec:lattice}
+\begin{prop}\label{prop:pair}
+For \(m,n\in\Z\) there is a class \(z\in\II(F_a)_{\tf}\) with
+\(\D(z)=m[P]+n[P+T]\) exactly in the following cases.
+The class in the last column is unique.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+ Parameter & Condition & Class\\
+\midrule
+ \(a\ne 8,16\) & \(m=n\in 2^{4-j(a)}\Z\) & \(mA/16\)\\
+ \(a=8\) & \(16\mid5m+3n\) & \(\dfrac{5m+3n}{16}\cdot\dfrac A8\)\\[4pt]
+ \(a=16\) & \(16\mid6m+5n\) & \(\dfrac{6m+5n}{16}\cdot C\)\\[3pt]
+\bottomrule
+\end{tabular}
+\end{center}
+\end{prop}
+\begin{proof}
+For any rational horizontal class \(z\), \eqref{eq:DC} and
+injectivity in \eqref{eq:GL} give
+\begin{equation}\label{eq:recovery}
+ \D(z)=m[P]+n[P+T]\quad\Longleftrightarrow\quad
+ z=\frac{m+n}{32}A+\frac{m-n}{32}C.
+\end{equation}
+The right side maps to the left side by direct substitution.
+This requires no independence of the two brackets.
+
+For \(a\ne8,16\), \(c=16/a\) is nonintegral.
+Lemma~\ref{lem:vertical} gives a non-torsion residue of \(C\) at
+a vertical valuation, where \(A\) and every integral class have
+trivial residue. For the latter assertion pull back a model lift
+to the valuation ring by properness. Taking residues tensored
+with \(\Q\) in \eqref{eq:recovery} forces \(m=n\). Now use
+Theorem~\ref{thm:val}. Indeed for odd \(r\), membership of
+\(rA/2^b\) in the integral image implies membership of \(A/2^b\)
+by B\'ezout applied to \(r,2^b\). No finite generation is required.
+
+At \(a=8\) the right side of \eqref{eq:recovery} is
+\((5m+3n)A/128\) by Lemma~\ref{lem:lines}. At \(a=16\) it is
+\((6m+5n)C/16\), and \(C\) is integral by \(c=1\).
+Here \(A=11C\) and \(j(16)=0\), so \(C\) cannot be halved in the
+integral image. The same B\'ezout argument proves both rows.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:grid}]
+All three generators in the table occur. Take the pairs
+\((2^{4-j(a)},2^{4-j(a)})\), \((2,2)\), and \((1,2)\),
+respectively. An integral sum of symbols of \(S\)-units on \(F_a\)
+has point differences in \(S\) with integer coefficients. Inversion
+leaves only \([P]\) and \([P+T]\) in the rational group.
+
+Conversely, the generators just found admit such presentations.
+The two coordinate pairs are supported on \(S\) by Section~\ref{sec:diamond}.
+The divisors of \(s,U,W\) are twice the differences from the origin
+of \(B,T,B+T\), respectively. The zeros of \(s-1,s+1\) lie at
+\(\pm P,\pm(P+T)\). The formulas for \(R^2,1-R^2,L\) show that
+\(R,1\pm R,p,L\) are also units off \(S\). Thus the halves
+\eqref{eq:signs} and the quarter \(J\) for \(a=12\) use only this
+support. At \(a=8\) the isomorphism to \(F_2\) preserves \(s\)
+and interchanges the roles of \(U,W\) up to constants. It carries
+the eight-point sets onto one another and pulls \(R\) at parameter
+2 back to \(Z\). The integral eighth constructed above therefore
+has the required support. At \(a=16\) use \(C\) itself.
+\end{proof}
+
+\subsection*{Why the specified vector need not lift}
+Before imposing Steinberg relations, combine the point differences
+of an integer sum of \(S\)-unit symbols by inversion alone, discarding
+self-inverse terms. Write \((m_0,n_0)\) for the two remaining
+coefficients. Then
+\[
+ 4\mid m_0+n_0,\qquad 4\mid m_0-n_0 .
+\]
+Indeed push the two divisors in a symbol to each of the two cyclic
+quotients of order four used in \eqref{eq:DC}.
+For either pushed divisor \(d\), principality gives
+\(\sum d_i=0,\ \sum i d_i\equiv0\bmod4\).
+Both coordinates of \((d_0-d_2,d_1-d_3)\) are therefore even.
+The determinant of the two such vectors is the antisymmetric
+correlation at shift one in that quotient. These two correlations
+are \(m_0+n_0\) and \(m_0-n_0\), respectively, after summing.
+At \(a=16\), \(C\) admits the final representative \((1,2)\)
+by Proposition~\ref{prop:pair}. Indeed
+\((16,-16)-(1,2)=3(5,-6)\), which vanishes by the parallel-line
+relation over \(\Q\). Yet \((1,2)\) violates both congruences.
+Thus equality of the two groups of classes cannot be strengthened
+to an assertion about every prescribed vector prior to the relations.
+
+\begin{remark}
+To compare with the earlier eighth at \(a=8\), put
+\(X'=D/4,\ Y'=V/8\) in the model of \cite[Section~4]{Zheng}.
+In those coordinates \(A_0=P,\ Q=B+T\). The two divisors of
+\(\gamma^\circ\) there are \(2[P]-2[-P]\) and
+\(2[B+T]+2[O]-2[P]-2[-P]\).
+Their convolution is \(8([P+T]-[P])=-\D(C)/2\).
+Thus \(\gamma^\circ=-C/2=-A/8\) rationally, using
+Lemma~\ref{lem:lines}. This also agrees with Brunault's calculation
+on \(X_0(24)\) in \cite[Appendix~B, (7.5)--(7.6) and Theorem~7.6]{AC}.
+Indeed in his coordinates \((D/16+2,V/64)\) the points
+\(p_1=(0,2)\), \(p_2=(1,0)\) give \(P=p_1+p_2,\ P+T=-p_1\),
+and our point-difference convention is \(-\beta\).
+The proof above gives a separate representative via parameter 2.
+\end{remark}

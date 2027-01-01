@@ -1,0 +1,191 @@
+\section{Two pullbacks and their residues}\label{sec:maps}
+For a positive rational \(k\ne4\) use
+\[
+ C_k:\quad v^2=d(d^2+(k^2-8)d+16),\qquad
+ x=\frac{kd-v}{2(4-d)},\quad y=\frac{kd+v}{2(4-d)}.
+\]
+Then \(xy=-d/4\) and \(x+x^{-1}+y+y^{-1}=-k\).
+Take the point at infinity as origin on each cubic. With \(c=16/a\)
+we have the following maps out of \(F_a\), in the order \(d,v\):
+\begin{align*}
+ p_a&=\left(\frac{D(D+16)}{4(D+a^2)},
+       \frac V8\left(1-\frac{a^2(a^2-16)}{(D+a^2)^2}\right)\right),\\
+ p_c&=\left(\frac{4D(D+a^2)}{a^2(D+16)},
+       \frac{8V}{a^3}\left(1-\frac{16(16-a^2)}{(D+16)^2}\right)\right).
+\end{align*}
+Substitution gives \(C_a,C_c\), respectively. Both maps send the origin
+to the origin and have degree two by the horizontal coordinates.
+The second formula is the first at parameter \(c\) after
+\((D,V)\mapsto(16D/a^2,64V/a^3)\). Put \(C=p_c^*\xi_c\).
+The notation \(C\) without a subscript denotes a symbol.
+
+\begin{lemma}\label{lem:vertical}
+For integral \(k\), \(\xi_k\) has trivial tame symbol at all divisorial
+valuations. For rational nonintegral \(k\) it is horizontally unramified
+and has a non-torsion tame symbol over every prime dividing its
+denominator. These properties persist under finite pullback.
+\end{lemma}
+\begin{proof}
+Use \(\partial_w\sym{f}{g}=(-1)^{ij}\overline{f^j/g^i}\) for
+\(i=w(f),j=w(g)\). When \(w(k)\ge0\), a nonunit among \(x,y\)
+forces their orders to have equal absolute value by the equation.
+Replacing each by its inverse if necessary, both have order \(b>0\),
+and their ratio reduces to \(-1\). The sign is \((-1)^{b^2+b}=1\).
+Inverting an entry inverts the tame symbol.
+
+Write \(k=A_0/B_0\) in lowest terms and take \(\ell\mid B_0\).
+Putting \(y=B_0 z\) and multiplying the equation by \(B_0\)
+gives \(1/z=-A_0\) at the generic point of the reduced \(x\)-line
+in characteristic \(\ell\). This root is simple. Over the completion
+for the Gauss valuation of \(\Q(x)\), Hensel lifting therefore gives
+a branch with \(z\) a unit. Its tame symbol is
+\(\bar x^{\ord_\ell(B_0)}\). Under extension of valuations the residue
+is mapped into the new residue field and raised to the positive
+ramification index.
+\end{proof}
+
+\subsection{An exact choice of half}
+Use the functions
+\begin{equation}\label{eq:functions}
+ \begin{gathered}
+ s=D/(4a),\quad U=4s+a,\quad W=as+4,\quad
+ R=\frac{aV}{D(D+a^2)},\quad Z=\frac{4V}{D(D+16)},\\
+ R^2=\frac{W}{sU},\quad RZ=1/s,\qquad
+ p=\frac{1-R}{1+R},\quad q=-\frac{1-Z}{1+Z}.
+ \end{gathered}
+\end{equation}
+The pair \(s,R\) gives the function field. Write \(x_a,y_a\) and
+\(x_c,y_c\) for the pullbacks of the two coordinate pairs.
+The map formulas give
+\[
+ x_a=-p^2y_a,\quad p y_a=-sR,\qquad
+ x_c=-q^2y_c,\quad q y_c=sZ .
+\]
+Since \(2\sym{p}{p}=2\sym{p}{R}=0\) by skew symmetry and the
+Steinberg relations for \(R,-R\), and similarly for \(q,Z\), we obtain
+\begin{equation}\label{eq:twice}
+ A=2\sym{p}{s},\qquad C=2\sym{q}{s}.
+\end{equation}
+Set
+\[
+ H=\sym{p}{s}+\sym{-1}{1+s},\qquad
+ \theta_s=\sym{-1}{s},\quad\theta_U=\sym{-1}{U}.
+\]
+In particular \(2H=A\).
+
+
+To identify the torsion terms use \(X=D/16,\ Y=V/64,\ u=a/4\).
+Then \(Y^2=X(X+1)(X+u^2)\), and the symbol in
+\cite[Proposition~10.2]{DGJK} is
+\begin{equation}\label{eq:alpha}
+\begin{gathered}
+ v_u=(X+u^2)/Y=Z,\quad
+ w_u=\frac{u(X+1)-Y}{u(X+1)+Y}=-p,\quad
+ h_u=\frac{u(X+1)+Y}{X+u},\\
+ \alpha_u=\sym{v_u}{w_u}+\sym{-1}{h_u}.
+\end{gathered}
+\end{equation}
+Indeed \(\sym{p}{R}=\sym{-1}{1+R}\), so
+\[
+ H-\alpha_u=\sym{-1}{\frac{(1+R)(1+s)}{Zh_u}}.
+\]
+The second entry is \((X+u)^2/(u(X+u^2))\), of square class \(U\).
+Also \(w_{-u}=1/w_u,\ h_u h_{-u}=X+1\), and \(X+1=W/4\).
+Thus, with no torsion suppressed,
+\begin{equation}\label{eq:signs}
+ \alpha_u=H+\theta_U,\qquad -\alpha_{-u}=H+\theta_s,\qquad
+ A=2\alpha_u .
+\end{equation}
+The order of the two coordinate functions matters for the last sign.
+
+\subsection{Local formulas}
+Let \(B=(0,0)\), so
+\(\divi s=2[B]-2[O]\) and \(\divi U=2[T]-2[O]\).
+At a discrete valuation \(w\) trivial or nonnegative on the integers
+put \(e=w(s), r=w(U), b=w(W)\) and \(z=w(R)\).
+We use these conventions also for evaluation at local points
+where the displayed entries are defined and nonzero.
+For the rest of this subsection \(a\) is integral, including the
+auxiliary case \(a=2\).
+Outside residue characteristic two one has
+\begin{equation}\label{eq:H}
+ \partial_w H=
+ \begin{cases}
+   (-1)^e & e\ne0,\\
+   (-1)^r & e=0,\ \bar s=-1,\\
+   1 & \text{otherwise}.
+ \end{cases}
+ \qquad
+ \partial_w\theta_s=(-1)^e,\quad\partial_w\theta_U=(-1)^r .
+\end{equation}
+In fact \(2z=b-e-r\). For \(e>0\), \(b=0,\ z<0\), and
+\(\bar p=-1\). For \(e<0\), \(r=e,\ b\ge e,\ z>0\), and \(\bar p=1\).
+In the latter case the sign comes from \(1+s\).
+When \(e=0\), use \(1-R^2=4(s^2-1)/(sU)\).
+A nonzero order of \(p\) requires \(\bar s=\pm1\).
+At \(\bar s=-1\), \(w(p)\equiv w(1+s)-r\bmod 2\), as required.
+In characteristic two all three residues are 1 since their squares
+are 1 by Lemma~\ref{lem:vertical}. All three symbols are horizontally
+unramified by the divisors just given and \(a\ne4\).
+
+If \(a-4\) has no odd prime divisor, \(H+\theta_s\) is integral
+by \eqref{eq:H}, since \(U\) is a unit when \(\bar s=-1\).
+If \(a+4\) has no odd prime divisor, \(H+\theta_U\) is integral.
+Indeed \(r\equiv e\bmod2\) when \(e\ne0\).
+For \(e=0,\bar s=1\) we have \(r=0\), and for
+\(\bar s\ne\pm1,\ r>0\), the unit \(W-sU=4(1-s^2)\) forces
+\(b=0\), so \(r\) is even.
+
+\subsection{A second division with two horizontal residues}
+Put
+\[
+ K=a+4,\qquad L=1+sR^2=K(1+s)/U,\qquad
+ J_0=\sym{2/(1+R)}{s}-\sym{L}{R}.
+\]
+The following identity will serve both as a construction and as
+an obstruction:
+\begin{equation}\label{eq:J0}
+ \alpha_u=2J_0-\sym{K}{-s}.
+\end{equation}
+Indeed, expanding \(p=4(s^2-1)/(sU(1+R)^2)\) gives
+\(H=2\sym{2/(1+R)}{s}-\sym{U}{s}\).
+Use \(\sym{1+s}{-s}=\sym{L}{-sR^2}=0\) to get
+\(\sym{U}{-s}=\sym{K}{-s}+2\sym{L}{R}\).
+
+\begin{lemma}\label{lem:J}
+The only nontrivial horizontal residues of \(J_0\) are \(K\) at \(B\)
+and \(K^{-1}\) at \(O\). If \(K=h^2\), set
+\(J=J_0-\sym{h}{-s}\). Then \(2J=\alpha_u\), and at valuations
+where \(2,h\) are units,
+\begin{equation}\label{eq:J}
+ \partial_w J=
+ \begin{cases}
+   \overline{(h/2)^r}&e>0,\\
+   \overline{(2/h)^{b-e}}&e<0,\\
+   1&e=0 .
+ \end{cases}
+\end{equation}
+\end{lemma}
+\begin{proof}
+At \(B\), \(e=2,\ z=-1\), and the first term of \(J_0\) gives
+\(4/(sR^2)\) in the residue field, equal to \(a\). The second
+contributes \(L(B)=K/a\). At \(O\), \(e=-2,\ z=1\), so the product
+is \(1/(4L(O))=1/K\).
+
+For \(e=0\) and \(K,2\) units the computation for \(J_0\) and \(J\)
+is the same. If \(z<0\), use \(\overline{L/(sR^2)}=1\)
+to cancel the factors. If \(z>0\) use \(\bar L=1\).
+For \(z=0\) the result is \(\bar s^{w(1+R)}\bar R^{w(L)}\).
+Here \(w(L)>0\) forces \(\bar s=-1,\bar R=\pm1\), and
+\(w(1+R)>0\) forces \(\bar s=\pm1\).
+If both reductions are \(-1\), then
+\(w(1+R)=w(1+s)-r=w(L)\). This also finishes the horizontal
+calculation without any square hypothesis.
+
+For \(e>0\), \(2z=-e-r<0\) and \(w(L)=-r\).
+The tame sign in the product is \((-1)^{z(r-e)}=1\).
+The remaining unit reduces to \((2/h)^e(sR^2/L)^z\), with
+\(sR^2/L\) reducing to \(4/h^2\). For \(e<0\),
+\(r=e,\ 2z=b-2e>0\), and \(\bar L=\overline{h^2/4}\).
+The resulting exponent of \(2/h\) is \(e+2z=b-e\).
+\end{proof}

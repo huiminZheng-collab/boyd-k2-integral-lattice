@@ -1,0 +1,62 @@
+halves.gp
+PASS R^2 and RZ
+PASS L
+PASS torsion correction
+PASS p_a
+PASS p_c
+PASS both products
+PASS pq and p/q
+PASS p Moebius
+PASS q Moebius
+PASS x_a and y_a
+PASS x_c and y_c
+
+eight.gp
+PASS quotient e=1
+PASS quotient e=-1
+PASS a=8 support
+PASS [1, 4, 7] exact intersections
+PASS [2, 5, 5] exact intersections
+PASS a=8 lambdas 6,-10 -> A=4C
+PASS a=16 independent order 8,2
+PASS a=16 conjugation
+PASS [1, 8, 15] exact intersections
+PASS [2, 11, 11] exact intersections
+PASS [2, 9, 13] exact intersections
+PASS [4, 10, 10] exact intersections
+PASS [5, 8, 11] exact intersections
+PASS [2, 15, 15] exact intersections
+PASS all six coordinates on each row
+a=16 rows [-3, 3, 4, 2, -3, -5] [-3, 3, -2, -4, 5, 3] [4, -6, 2, -2, 2, -2]
+PASS a=16 combination -> A=11C
+
+dyadic.py
+a=12 s=7 R^2=11/35 signs=(-1, -1, 1)
+a=12 s=15 R^2=23/135 signs=(1, -1, 1)
+a=2 s=3 R^2=5/21 signs=(-1, -1, -1)
+a=2 s=7 R^2=3/35 signs=(1, -1, -1)
+PASS dyadic signs and both lattice congruences.
+
+local.py
+Order of columns: H, theta_s, theta_U, and when specified J. Both signs of R.
+a=  7 l= 3 s=-1+pi reference=(1, 1, 1) special=(-1, 1, -1)
+a=  7 l=11 s= 1+pi reference=(1, 1, 1) special=(1, 1, -1)
+a=  9 l= 5 s=-1+pi reference=(1, 1, 1) special=(-1, 1, -1)
+a=  9 l=13 s= 1+pi reference=(1, 1, 1) special=(1, 1, -1)
+a= 13 l= 3 s=-1+pi reference=(1, 1, 1) special=(-1, 1, -1)
+a= 13 l=17 s= 1+pi reference=(1, 1, 1) special=(1, 1, -1)
+a= 21 l=17 s=-1+pi reference=(1, 1, 1) special=(-1, 1, -1)
+a= 21 l= 5 s= 1+pi reference=(1, 1, 1) special=(1, 1, -1)
+a= 45 l=41 s=-1+pi reference=(1, 1, 1) special=(-1, 1, -1)
+a= 45 l= 7 s= 1+pi reference=(1, 1, 1) special=(1, 1, -1)
+a= 60 l= 3 s= 0+pi reference=(1, 1, 1, 1) special=(-1, -1, -1, 1)
+a= 60 l= 5 s= 0+pi reference=(1, 1, 1, 1) special=(-1, -1, -1, -1)
+a=252 l= 7 s= 0+pi reference=(1, 1, 1, 1) special=(-1, -1, -1, 1)
+a=252 l= 3 s= 0+pi reference=(1, 1, 1, 1) special=(-1, -1, -1, -1)
+a=1020 l= 3 s= 0+pi reference=(1, 1, 1, 1) special=(-1, -1, -1, 1)
+a=1020 l=17 s= 0+pi reference=(1, 1, 1, 1) special=(-1, -1, -1, -1)
+a=4092 l=31 s= 0+pi reference=(1, 1, 1, 1) special=(-1, -1, -1, 1)
+a=4092 l=11 s= 0+pi reference=(1, 1, 1, 1) special=(-1, -1, -1, -1)
+a= 12 l= 3 s= 0+pi reference=(1, 1, 1, 1) special=(-1, -1, -1, 1)
+extra points grouped by a, w(s)>0, w(s)<0: [((12, False, False), 96), ((12, False, True), 24), ((12, True, False), 24), ((60, False, False), 96), ((60, False, True), 32), ((60, True, False), 34), ((252, False, False), 96), ((252, False, True), 32), ((252, True, False), 34)]
+PASS. Arithmetic samples only. General proof in the paper.

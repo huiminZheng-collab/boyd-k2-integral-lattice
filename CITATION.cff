@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the paper by its title and version."
+title: "Integral divisibility and an eight-point lattice in K2 for Boyd's family"
+authors:
+  - family-names: Zheng
+    given-names: Huimin
+date-released: 2027-01-01
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/huiminZheng-collab/boyd-k2-integral-lattice"
